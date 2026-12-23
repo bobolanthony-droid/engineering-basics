@@ -12,7 +12,7 @@ from models import Document, parse_document
 
 
 def test_parse_valid_document():
-    data = {"title": " policy", "text": "Refunds within 30 days.", "source": "policy.pdf"}
+    data = {"title": "Refund policy", "text": "Refunds within 30 days.", "source": "policy.pdf"}
     document = parse_document(data)
     assert document.title == "Refund policy"
     
